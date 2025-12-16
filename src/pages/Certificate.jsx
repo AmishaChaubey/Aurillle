@@ -161,26 +161,25 @@ export default function CertificatesPage() {
   };
 
   return (
-    <div className="min-h-screen text-white relative overflow-hidden mt-15">
+    <div className="min-h-screen text-white relative overflow-hidden mt-20">
       {/* Banner Section with Image */}
-      <div className="relative h-96 overflow-hidden">
+      <div className="relative h-[70vh] md:h-[80vh] overflow-hidden">
         <img 
-          src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1920&h=600&fit=crop" 
+          src="/banner-certi.png" 
           alt="Astrology Banner" 
           className="absolute inset-0 w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/70 to-[#3b1c59]"></div>
         
         <div className="relative z-10 container mx-auto px-4 h-full flex items-center">
-          <div className="w-full md:w-1/2 text-center md:text-left">
-            <div className="inline-flex items-center justify-center md:justify-start mb-6 bg-white/10 backdrop-blur-md rounded-full px-6 py-3 border border-white/20">
-              <Sparkles className="w-5 h-5 text-purple-500 mr-2" />
-              <span className="text-sm font-semibold tracking-wider uppercase">Credentials & Recognition</span>
+          <div className="w-full lg:w-1/2 text-center lg:text-left">
+            <div className="inline-flex items-center justify-center lg:justify-start mb-6 bg-white/10 backdrop-blur-md rounded-full px-4 sm:px-6 py-2 sm:py-3 border border-white/20">
+              <Sparkles className="w-4 h-4 sm:w-5 sm:h-5 text-purple-500 mr-2" />
+              <span className="text-xs sm:text-sm font-semibold tracking-wider uppercase">Credentials & Recognition</span>
             </div>
-            <h1 className="text-5xl md:text-6xl font-bold mb-4 bg-gradient-to-r from-white via-purple-200 to-purple-200 bg-clip-text text-transparent">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 text-white">
               Certifications & Achievements
             </h1>
-            <p className="text-lg text-white/90 leading-relaxed">
+            <p className="text-base sm:text-lg text-white/90 leading-relaxed px-4 lg:px-0">
               Recognized expertise in astrology, backed by professional certifications and years of dedicated practice
             </p>
           </div>
@@ -188,23 +187,6 @@ export default function CertificatesPage() {
       </div>
 
       {/* Stats Section */}
-      <div className="bg-[#3b1c59] py-10">
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
-            {stats.map((stat, index) => (
-              <div key={index} className="text-center">
-                <div className="bg-white/10 backdrop-blur-md rounded-full p-4 w-16 h-16 mx-auto mb-3 flex items-center justify-center border border-white/20">
-                  <stat.icon className="w-7 h-7 text-purple-400" />
-                </div>
-                <div className="text-2xl font-bold">{stat.value}</div>
-                <div className="text-sm text-white/70">{stat.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-
-      {/* Main Content with Background Image */}
       <div className="relative bg-[#3b1c59]" 
            style={{
              backgroundImage: 'url("/background.png")',
@@ -212,6 +194,19 @@ export default function CertificatesPage() {
              backgroundPosition: 'center',
              backgroundAttachment: 'fixed'
            }}>
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 max-w-4xl mx-auto py-10 md:py-12">
+            {stats.map((stat, index) => (
+              <div key={index} className="text-center">
+                <div className="bg-white/10 backdrop-blur-md rounded-full p-3 sm:p-4 w-12 h-12 sm:w-16 sm:h-16 mx-auto mb-2 sm:mb-3 flex items-center justify-center border border-white/20">
+                  <stat.icon className="w-5 h-5 sm:w-7 sm:h-7 text-purple-400" />
+                </div>
+                <div className="text-xl sm:text-2xl font-bold">{stat.value}</div>
+                <div className="text-xs sm:text-sm text-white/70">{stat.label}</div>
+              </div>
+            ))}
+          </div>
+        </div>
         
         {/* Decorative Background Elements */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -222,17 +217,17 @@ export default function CertificatesPage() {
 
         <div className="relative z-10">
           {/* Main Certificate Section - Two Column Layout */}
-          <div className="container mx-auto px-4 py-16">
-            <div className="max-w-6xl mx-auto mb-20">
-              <div className="bg-white/10 backdrop-blur-xl rounded-2xl p-8 md:p-10 border border-white/20 shadow-2xl hover:shadow-purple-500/20 transition-all duration-500 hover:border-white/30 group">
-                <div className="flex items-center mb-8">
+          <div className="container mx-auto px-4 py-8 sm:py-12 lg:py-16">
+            <div className="max-w-6xl mx-auto mb-12 sm:mb-16 lg:mb-20">
+              <div className="bg-white/10 backdrop-blur-xl rounded-2xl p-6 sm:p-8 md:p-10 border border-white/20 shadow-2xl hover:shadow-purple-500/20 transition-all duration-500 hover:border-white/30 group">
+                <div className="flex items-center mb-6 sm:mb-8">
                   <div className="bg-purple-400/20 backdrop-blur-sm p-3 rounded-xl border border-purple-400/30">
-                    <Award className="w-7 h-7 text-purple-200" />
+                    <Award className="w-6 h-6 sm:w-7 sm:h-7 text-purple-200" />
                   </div>
-                  <h2 className="text-3xl font-bold ml-4 transition-colors duration-300">Primary Certification</h2>
+                  <h2 className="text-2xl sm:text-3xl font-bold ml-4 transition-colors duration-300">Primary Certification</h2>
                 </div>
 
-                <div className="grid md:grid-cols-2 gap-8 items-center">
+                <div className="grid md:grid-cols-2 gap-6 md:gap-8 items-center">
                   {/* Left Column - Certificate Image */}
                   <div 
                     className="cursor-pointer relative group/img"
@@ -246,8 +241,8 @@ export default function CertificatesPage() {
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-purple-900/80 via-transparent to-transparent opacity-0 group-hover/img:opacity-100 transition-all duration-500"></div>
                       <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover/img:opacity-100 transition-opacity duration-500">
-                        <div className="bg-white/20 backdrop-blur-md px-6 py-3 rounded-full border border-white/30">
-                          <span className="text-white font-semibold flex items-center">
+                        <div className="bg-white/20 backdrop-blur-md px-4 py-2 sm:px-6 sm:py-3 rounded-full border border-white/30">
+                          <span className="text-white text-sm sm:text-base font-semibold flex items-center">
                             <Eye className="w-4 h-4 mr-2" />
                             View Full Size
                           </span>
@@ -257,35 +252,35 @@ export default function CertificatesPage() {
                   </div>
 
                   {/* Right Column - Certificate Details */}
-                  <div className="space-y-6">
+                  <div className="space-y-4 sm:space-y-6">
                     <div>
-                      <h3 className="text-2xl md:text-3xl font-bold mb-3 text-white transition-colors duration-300">
+                      <h3 className="text-xl sm:text-2xl md:text-3xl font-bold mb-2 sm:mb-3 text-white transition-colors duration-300">
                         {mainCertificate.title}
                       </h3>
-                      <div className="flex items-center space-x-4 mb-4">
+                      <div className="flex flex-col sm:flex-row sm:items-center space-y-2 sm:space-y-0 sm:space-x-4 mb-3 sm:mb-4">
                         <div className="flex items-center text-white">
-                          <Shield className="w-5 h-5 mr-2" />
-                          <span className="font-semibold">{mainCertificate.issuedBy}</span>
+                          <Shield className="w-4 h-4 sm:w-5 sm:h-5 mr-2" />
+                          <span className="font-semibold text-sm sm:text-base">{mainCertificate.issuedBy}</span>
                         </div>
                         <div className="flex items-center text-purple-300">
-                          <Calendar className="w-5 h-5 mr-2" />
-                          <span>{mainCertificate.year}</span>
+                          <Calendar className="w-4 h-4 sm:w-5 sm:h-5 mr-2" />
+                          <span className="text-sm sm:text-base">{mainCertificate.year}</span>
                         </div>
                       </div>
                     </div>
 
-                    <p className="text-white/80 leading-relaxed text-base">
+                    <p className="text-white/80 leading-relaxed text-sm sm:text-base">
                       {mainCertificate.description}
                     </p>
 
-                    <div className="space-y-3 pt-4">
-                      <h4 className="font-semibold text-lg text-purple-200 mb-3">Key Specializations:</h4>
+                    <div className="space-y-2 sm:space-y-3 pt-2 sm:pt-4">
+                      <h4 className="font-semibold text-base sm:text-lg text-purple-200 mb-2 sm:mb-3">Key Specializations:</h4>
                       {mainCertificate.highlights.map((highlight, index) => (
                         <div key={index} className="flex items-start space-x-3 group/item">
-                          <div className="mt-1 bg-purple-400/20 rounded-full p-1 group-hover/item:bg-purple-400/30 transition-colors duration-300">
-                            <CheckCircle className="w-4 h-4 text-purple-300" />
+                          <div className="mt-0.5 sm:mt-1 bg-purple-400/20 rounded-full p-1 group-hover/item:bg-purple-400/30 transition-colors duration-300">
+                            <CheckCircle className="w-3 h-3 sm:w-4 sm:h-4 text-purple-300" />
                           </div>
-                          <span className="text-white/90 group-hover/item:text-white transition-colors duration-300">{highlight}</span>
+                          <span className="text-white/90 text-sm sm:text-base group-hover/item:text-white transition-colors duration-300">{highlight}</span>
                         </div>
                       ))}
                     </div>
@@ -295,17 +290,17 @@ export default function CertificatesPage() {
             </div>
 
             {/* Journey Section */}
-            <div className="max-w-6xl mx-auto mb-20">
-              <div className="text-center mb-12">
-                <h2 className="text-4xl font-bold mb-4">My Journey to Expertise</h2>
-                <div className="w-24 h-1 bg-gradient-to-r from-transparent via-purple-500 to-transparent mx-auto"></div>
+            <div className="max-w-6xl mx-auto mb-12 sm:mb-16 lg:mb-20">
+              <div className="text-center mb-8 sm:mb-12">
+                <h2 className="text-3xl sm:text-4xl font-bold mb-4">My Journey to Expertise</h2>
+                <div className="w-16 sm:w-24 h-1 bg-gradient-to-r from-transparent via-purple-500 to-transparent mx-auto"></div>
               </div>
 
               {/* Journey Tab Navigation */}
-              <div className="flex flex-wrap justify-center mb-10 gap-2">
+              <div className="flex flex-wrap justify-center mb-8 sm:mb-10 gap-2">
                 <button
                   onClick={() => setActiveJourneyTab('education')}
-                  className={`px-6 py-2 rounded-full transition-all duration-300 ${activeJourneyTab === 'education' 
+                  className={`px-4 sm:px-6 py-2 rounded-full transition-all duration-300 text-sm sm:text-base ${activeJourneyTab === 'education' 
                     ? 'bg-purple-500 text-white' 
                     : 'bg-white/10 text-white/80 hover:bg-white/20'}`}
                 >
@@ -313,7 +308,7 @@ export default function CertificatesPage() {
                 </button>
                 <button
                   onClick={() => setActiveJourneyTab('practice')}
-                  className={`px-6 py-2 rounded-full transition-all duration-300 ${activeJourneyTab === 'practice' 
+                  className={`px-4 sm:px-6 py-2 rounded-full transition-all duration-300 text-sm sm:text-base ${activeJourneyTab === 'practice' 
                     ? 'bg-purple-500 text-white' 
                     : 'bg-white/10 text-white/80 hover:bg-white/20'}`}
                 >
@@ -321,7 +316,7 @@ export default function CertificatesPage() {
                 </button>
                 <button
                   onClick={() => setActiveJourneyTab('recognition')}
-                  className={`px-6 py-2 rounded-full transition-all duration-300 ${activeJourneyTab === 'recognition' 
+                  className={`px-4 sm:px-6 py-2 rounded-full transition-all duration-300 text-sm sm:text-base ${activeJourneyTab === 'recognition' 
                     ? 'bg-purple-500 text-white' 
                     : 'bg-white/10 text-white/80 hover:bg-white/20'}`}
                 >
@@ -329,45 +324,73 @@ export default function CertificatesPage() {
                 </button>
               </div>
 
-              {/* Journey Timeline */}
+              {/* Journey Timeline - Responsive Design */}
               <div className="relative">
-                <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-purple-400/30"></div>
+                {/* Desktop Timeline - Center Line */}
+                <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-purple-400/30"></div>
+                
+                {/* Mobile Timeline - Left Line */}
+                <div className="md:hidden absolute left-6 top-0 h-full w-0.5 bg-purple-400/30"></div>
+                
                 {journeyData[activeJourneyTab].map((item, index) => (
-                  <div key={index} className={`relative flex items-center mb-8 ${index % 2 === 0 ? 'flex-row' : 'flex-row-reverse'}`}>
-                    <div className={`w-5/12 ${index % 2 === 0 ? 'text-right pr-8' : 'text-left pl-8'}`}>
-                      <div className="bg-white/10 backdrop-blur-xl rounded-xl p-6 border border-white/20 hover:border-purple-400/50 transition-all duration-500">
+                  <div key={index} className={`relative flex items-center mb-6 md:mb-8 ${index % 2 === 0 && !window?.innerWidth < 768 ? 'flex-row' : 'flex-row-reverse'}`}>
+                    {/* Mobile: All items on the right */}
+                    <div className="md:hidden w-full pl-12">
+                      <div className="bg-white/10 backdrop-blur-xl rounded-md p-4 border border-white/20 hover:border-purple-400/50 transition-all duration-500">
                         <div className="flex items-center justify-between mb-2">
-                          <span className="text-purple-300 font-semibold">{item.year}</span>
-                          {activeJourneyTab === 'education' && <Book className="w-5 h-5 text-purple-400" />}
-                          {activeJourneyTab === 'practice' && <Target className="w-5 h-5 text-purple-400" />}
-                          {activeJourneyTab === 'recognition' && <Trophy className="w-5 h-5 text-purple-400" />}
+                          <span className="text-purple-300 font-medium text-sm">{item.year}</span>
+                          {activeJourneyTab === 'education' && <Book className="w-4 h-4 text-purple-400" />}
+                          {activeJourneyTab === 'practice' && <Target className="w-4 h-4 text-purple-400" />}
+                          {activeJourneyTab === 'recognition' && <Trophy className="w-4 h-4 text-purple-400" />}
                         </div>
-                        <h3 className="text-xl font-bold mb-1">{item.title}</h3>
+                        <h3 className="text-lg font-bold mb-2">{item.title}</h3>
                         <p className="text-sm text-purple-300 mb-2">{item.institution}</p>
                         <p className="text-white/70 text-sm">{item.description}</p>
                       </div>
                     </div>
-                    <div className="w-2/12 flex justify-center">
-                      <div className="w-6 h-6 bg-purple-500 rounded-full border-4 border-[#3b1c59] z-10"></div>
+                    
+                    {/* Desktop: Alternating left/right layout */}
+                    <div className="hidden md:flex w-5/12">
+                      <div className={`${index % 2 === 0 ? 'text-right pr-4' : 'text-left pl-4'} w-full`}>
+                        <div className="bg-white/10 backdrop-blur-xl rounded-md p-4 border border-white/20 hover:border-purple-400/50 transition-all duration-500">
+                          <div className="flex items-center justify-between mb-2">
+                            <span className="text-purple-300 font-medium text-sm">{item.year}</span>
+                            {activeJourneyTab === 'education' && <Book className="w-4 h-4 text-purple-400" />}
+                            {activeJourneyTab === 'practice' && <Target className="w-4 h-4 text-purple-400" />}
+                            {activeJourneyTab === 'recognition' && <Trophy className="w-4 h-4 text-purple-400" />}
+                          </div>
+                          <h3 className="text-lg font-bold mb-2">{item.title}</h3>
+                          <p className="text-sm text-purple-300 mb-2">{item.institution}</p>
+                          <p className="text-white/70 text-sm">{item.description}</p>
+                        </div>
+                      </div>
                     </div>
-                    <div className="w-5/12"></div>
+                    
+                    {/* Timeline Dot */}
+                    <div className="md:w-2/12 flex justify-center">
+                      <div className="md:hidden absolute left-6 w-3 h-3 bg-purple-500 rounded-full border-2 border-[#3b1c59] z-10"></div>
+                      <div className="hidden md:block w-3 h-3 bg-purple-500 rounded-full border-2 border-[#3b1c59] z-10"></div>
+                    </div>
+                    
+                    {/* Empty space for alternating layout */}
+                    <div className="hidden md:block w-5/12"></div>
                   </div>
                 ))}
               </div>
             </div>
 
             {/* Achievements Section with Tabs */}
-            <div className="max-w-6xl mx-auto mb-20">
-              <div className="text-center mb-12">
-                <h2 className="text-4xl font-bold mb-4">Additional Achievements</h2>
-                <div className="w-24 h-1 bg-gradient-to-r from-transparent via-purple-500 to-transparent mx-auto"></div>
+            <div className="max-w-6xl mx-auto mb-12 sm:mb-16 lg:mb-20">
+              <div className="text-center mb-8 sm:mb-12">
+                <h2 className="text-3xl sm:text-4xl font-bold mb-4">Additional Achievements</h2>
+                <div className="w-16 sm:w-24 h-1 bg-gradient-to-r from-transparent via-purple-500 to-transparent mx-auto"></div>
               </div>
 
               {/* Tab Navigation */}
-              <div className="flex flex-wrap justify-center mb-10 gap-2">
+              <div className="flex flex-wrap justify-center mb-8 sm:mb-10 gap-2">
                 <button
                   onClick={() => setActiveTab('all')}
-                  className={`px-6 py-2 rounded-full transition-all duration-300 ${activeTab === 'all' 
+                  className={`px-3 sm:px-6 py-2 rounded-full transition-all duration-300 text-sm sm:text-base ${activeTab === 'all' 
                     ? 'bg-purple-500 text-white' 
                     : 'bg-white/10 text-white/80 hover:bg-white/20'}`}
                 >
@@ -375,7 +398,7 @@ export default function CertificatesPage() {
                 </button>
                 <button
                   onClick={() => setActiveTab('Vedic')}
-                  className={`px-6 py-2 rounded-full transition-all duration-300 ${activeTab === 'Vedic' 
+                  className={`px-3 sm:px-6 py-2 rounded-full transition-all duration-300 text-sm sm:text-base ${activeTab === 'Vedic' 
                     ? 'bg-purple-500 text-white' 
                     : 'bg-white/10 text-white/80 hover:bg-white/20'}`}
                 >
@@ -383,7 +406,7 @@ export default function CertificatesPage() {
                 </button>
                 <button
                   onClick={() => setActiveTab('Western')}
-                  className={`px-6 py-2 rounded-full transition-all duration-300 ${activeTab === 'Western' 
+                  className={`px-3 sm:px-6 py-2 rounded-full transition-all duration-300 text-sm sm:text-base ${activeTab === 'Western' 
                     ? 'bg-purple-500 text-white' 
                     : 'bg-white/10 text-white/80 hover:bg-white/20'}`}
                 >
@@ -391,7 +414,7 @@ export default function CertificatesPage() {
                 </button>
                 <button
                   onClick={() => setActiveTab('Numerology')}
-                  className={`px-6 py-2 rounded-full transition-all duration-300 ${activeTab === 'Numerology' 
+                  className={`px-3 sm:px-6 py-2 rounded-full transition-all duration-300 text-sm sm:text-base ${activeTab === 'Numerology' 
                     ? 'bg-purple-500 text-white' 
                     : 'bg-white/10 text-white/80 hover:bg-white/20'}`}
                 >
@@ -399,7 +422,7 @@ export default function CertificatesPage() {
                 </button>
                 <button
                   onClick={() => setActiveTab('Tarot')}
-                  className={`px-6 py-2 rounded-full transition-all duration-300 ${activeTab === 'Tarot' 
+                  className={`px-3 sm:px-6 py-2 rounded-full transition-all duration-300 text-sm sm:text-base ${activeTab === 'Tarot' 
                     ? 'bg-purple-500 text-white' 
                     : 'bg-white/10 text-white/80 hover:bg-white/20'}`}
                 >
@@ -408,7 +431,7 @@ export default function CertificatesPage() {
               </div>
 
               {/* Achievements Grid */}
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
                 {filteredAchievements.map((achievement, index) => (
                   <div
                     key={index}
@@ -417,31 +440,31 @@ export default function CertificatesPage() {
                     onMouseEnter={() => setHoveredCard(index)}
                     onMouseLeave={() => setHoveredCard(null)}
                   >
-                    <div className="relative overflow-hidden h-56">
+                    <div className="relative overflow-hidden h-48 sm:h-56">
                       <img
                         src={achievement.url}
                         alt={achievement.title}
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-125"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#3b1c59] via-[#3b1c59]/50 to-transparent opacity-60 group-hover:opacity-80 transition-opacity duration-500"></div>
-                      <div className="absolute top-3 right-3 bg-purple-500 text-[#3b1c59] px-4 py-1.5 rounded-full text-sm font-bold shadow-lg">
+                      <div className="absolute top-3 right-3 bg-purple-500 text-[#3b1c59] px-3 py-1 sm:px-4 sm:py-1.5 rounded-full text-xs sm:text-sm font-bold shadow-lg">
                         {achievement.year}
                       </div>
-                      <div className="absolute top-3 left-3 bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold">
+                      <div className="absolute top-3 left-3 bg-white/20 backdrop-blur-md px-2 py-1 sm:px-3 sm:py-1 rounded-full text-xs font-semibold">
                         {achievement.category}
                       </div>
                       <div className={`absolute inset-0 flex items-center justify-center transition-opacity duration-500 ${hoveredCard === index ? 'opacity-100' : 'opacity-0'}`}>
-                        <div className="bg-white/20 backdrop-blur-md px-4 py-2 rounded-full border border-white/30">
-                          <span className="text-white text-sm font-semibold">View Certificate</span>
+                        <div className="bg-white/20 backdrop-blur-md px-3 py-2 sm:px-4 sm:py-2 rounded-full border border-white/30">
+                          <span className="text-white text-xs sm:text-sm font-semibold">View Certificate</span>
                         </div>
                       </div>
                     </div>
-                    <div className="p-5">
-                      <h3 className="text-lg font-bold mb-2 group-hover:text-purple-400 transition-colors duration-300 min-h-[3.5rem]">
+                    <div className="p-4 sm:p-5">
+                      <h3 className="text-base sm:text-lg font-bold mb-2 group-hover:text-purple-400 transition-colors duration-300 min-h-[3rem] sm:min-h-[3.5rem]">
                         {achievement.title}
                       </h3>
-                      <div className="flex items-center text-sm text-white/70">
-                        <Shield className="w-4 h-4 mr-2 text-purple-300" />
+                      <div className="flex items-center text-xs sm:text-sm text-white/70">
+                        <Shield className="w-3 h-3 sm:w-4 sm:h-4 mr-2 text-purple-300" />
                         <span>{achievement.issuedBy}</span>
                       </div>
                     </div>
@@ -450,92 +473,14 @@ export default function CertificatesPage() {
               </div>
             </div>
 
-            {/* Testimonials Section */}
-            <div className="max-w-6xl mx-auto mb-20">
-              <div className="text-center mb-12">
-                <h2 className="text-4xl font-bold mb-4">Client & Colleague Testimonials</h2>
-                <div className="w-24 h-1 bg-gradient-to-r from-transparent via-purple-500 to-transparent mx-auto"></div>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                {testimonials.map((testimonial, index) => (
-                  <div key={index} className="bg-white/10 backdrop-blur-xl rounded-xl p-6 border border-white/20 hover:border-purple-400/50 transition-all duration-500">
-                    <div className="flex items-center mb-4">
-                      <div className="bg-purple-400/20 rounded-full p-3 mr-3">
-                        <MessageSquare className="w-5 h-5 text-purple-300" />
-                      </div>
-                      <div>
-                        <h3 className="font-bold">{testimonial.name}</h3>
-                        <p className="text-sm text-purple-300">{testimonial.role}</p>
-                      </div>
-                    </div>
-                    <div className="flex mb-3">
-                      {renderStars(testimonial.rating)}
-                    </div>
-                    <p className="text-white/80 italic">"{testimonial.content}"</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            {/* Continuing Education Section */}
-            <div className="max-w-6xl mx-auto mb-20">
-              <div className="text-center mb-12">
-                <h2 className="text-4xl font-bold mb-4">Continuing Education</h2>
-                <div className="w-24 h-1 bg-gradient-to-r from-transparent via-purple-500 to-transparent mx-auto"></div>
-                <p className="text-white/70 mt-4">Always learning, always growing - my commitment to expanding astrological knowledge</p>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                {continuingEducation.map((course, index) => (
-                  <div key={index} className="bg-white/10 backdrop-blur-xl rounded-xl p-6 border border-white/20 hover:border-purple-400/50 transition-all duration-500">
-                    <div className="flex items-center justify-between mb-4">
-                      <div className="bg-purple-400/20 rounded-full p-3">
-                        <BookOpen className="w-5 h-5 text-purple-300" />
-                      </div>
-                      <span className={`px-3 py-1 rounded-full text-xs font-semibold ${
-                        course.status === "Completed" 
-                          ? "bg-green-400/20 text-green-300" 
-                          : course.status === "In Progress" 
-                            ? "bg-yellow-400/20 text-yellow-300" 
-                            : "bg-blue-400/20 text-blue-300"
-                      }`}>
-                        {course.status}
-                      </span>
-                    </div>
-                    <h3 className="text-xl font-bold mb-2">{course.title}</h3>
-                    <p className="text-sm text-purple-300 mb-4">{course.provider}</p>
-                    
-                    <div className="mb-4">
-                      <div className="flex justify-between text-sm mb-1">
-                        <span>Progress</span>
-                        <span>{course.progress}%</span>
-                      </div>
-                      <div className="w-full bg-white/10 rounded-full h-2">
-                        <div 
-                          className="bg-gradient-to-r from-purple-400 to-purple-600 h-2 rounded-full transition-all duration-500" 
-                          style={{ width: `${course.progress}%` }}
-                        ></div>
-                      </div>
-                    </div>
-                    
-                    <div className="flex items-center text-sm text-white/70">
-                      <Zap className="w-4 h-4 mr-2 text-purple-400" />
-                      <span>{course.nextMilestone}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
             {/* Credentials Note */}
-            <div className="max-w-3xl mx-auto mt-20 pb-16">
-              <div className="bg-white/10 backdrop-blur-xl rounded-2xl p-8 border border-white/20 shadow-xl text-center">
+            <div className="max-w-3xl mx-auto mt-12 sm:mt-16 lg:mt-20 pb-8 sm:pb-12 lg:pb-16">
+              <div className="bg-white/10 backdrop-blur-xl rounded-2xl p-6 sm:p-8 border border-white/20 shadow-xl text-center">
                 <div className="inline-flex items-center justify-center mb-4 bg-yellow-400/20 backdrop-blur-sm p-3 rounded-full border border-yellow-400/30">
-                  <Star className="w-6 h-6 text-purple-400" />
+                  <Star className="w-5 h-5 sm:w-6 sm:h-6 text-purple-400" />
                 </div>
-                <h3 className="text-2xl font-bold mb-4">Verified & Recognized</h3>
-                <p className="text-white/80 leading-relaxed">
+                <h3 className="text-xl sm:text-2xl font-bold mb-4">Verified & Recognized</h3>
+                <p className="text-white/80 leading-relaxed text-sm sm:text-base">
                   All certifications are verified and recognized by international astrology bodies. 
                   Each achievement represents dedication to mastering the ancient science of astrology 
                   and commitment to providing accurate guidance to seekers.
@@ -546,21 +491,21 @@ export default function CertificatesPage() {
         </div>
       </div>
 
-      {/* Modal for Full Image View - Slightly Larger Size */}
+      {/* Modal for Full Image View - Responsive */}
       {selectedImage && (
         <div 
-          className="fixed inset-0 bg-black/95 backdrop-blur-sm z-50 flex items-center justify-center p-4"
+          className="fixed inset-0 bg-black/95 backdrop-blur-sm z-50 flex items-center justify-center p-2 sm:p-4"
           onClick={closeModal}
         >
-          <div className="relative max-w-4xl w-full h-[32rem] animate-fadeIn">
+          <div className="relative w-full h-[90vh] sm:h-[80vh] md:max-w-4xl animate-fadeIn">
             <button
               onClick={closeModal}
-              className="absolute -top-8 right-0 text-white hover:text-purple-400 transition-colors duration-300 bg-white/10 backdrop-blur-md px-3 py-1 rounded-full border border-white/20 hover:border-yellow-400/50 text-xs font-semibold"
+              className="absolute -top-8 sm:-top-8 right-0 text-white hover:text-purple-400 transition-colors duration-300 bg-white/10 backdrop-blur-md px-3 py-1 rounded-full border border-white/20 hover:border-yellow-400/50 text-xs font-semibold"
             >
               ✕ Close
             </button>
-            <div className="bg-white/10 backdrop-blur-2xl rounded-lg p-4 border border-white/30 shadow-2xl h-full overflow-hidden">
-              <div className="h-4/5 overflow-hidden rounded-md">
+            <div className="bg-white/10 backdrop-blur-2xl rounded-lg p-2 sm:p-4 border border-white/30 shadow-2xl h-full overflow-hidden flex flex-col">
+              <div className="flex-1 overflow-hidden rounded-md">
                 <img
                   src={selectedImage.url}
                   alt={selectedImage.title}
@@ -568,7 +513,7 @@ export default function CertificatesPage() {
                 />
               </div>
               <div className="mt-3 text-center">
-                <h3 className="text-lg font-bold mb-1">{selectedImage.title}</h3>
+                <h3 className="text-base sm:text-lg font-bold mb-1">{selectedImage.title}</h3>
                 {selectedImage.issuedBy && (
                   <div className="flex items-center justify-center text-purple-400 mb-1">
                     <Shield className="w-3 h-3 mr-1" />
@@ -579,7 +524,7 @@ export default function CertificatesPage() {
                   <p className="text-purple-300 font-semibold mb-1 text-xs">{selectedImage.year}</p>
                 )}
                 {selectedImage.description && (
-                  <p className="text-white/80 text-xs max-w-2xl mx-auto mb-2">{selectedImage.description}</p>
+                  <p className="text-white/80 text-xs max-w-2xl mx-auto mb-2 px-2">{selectedImage.description}</p>
                 )}
               </div>
             </div>
