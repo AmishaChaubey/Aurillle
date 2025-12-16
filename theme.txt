@@ -1,0 +1,26 @@
+🌸 1. Color Palette (Premium Rose-Gold Theme)
+Use	Color Name	Hex Code	RGB
+Primary Logo Color	Rose Gold	#B87A60	rgb(184, 122, 96)
+Background Color	Soft Ivory	#F8F4F2	rgb(248, 244, 242)
+Accent Color	Warm Beige	#EBD9CF	rgb(235, 217, 207)
+Text (Tagline / Body)	Charcoal Gray	#4C3F36	rgb(76, 63, 54)
+Highlight (Hover / Icon)	Pale Gold	#D4AF91	rgb(212, 175, 145)
+
+
+
+🖋️ 2. Fonts
+Element	Font Family	Backup Font	Style
+Logo Text (Auríelle)	Playfair Display	Georgia, serif	Elegant Serif
+Tagline (“Her Aura. Her Beauty.”)	Lora	Times New Roman, serif	Medium weight
+Website Body Text	Inter	Helvetica, sans-serif	Clean, Modern
+Button / CTA Text	Poppins	Arial, sans-serif	Semi-bold, uppercase
+
+
+📏 3. Font Sizes (for Web Use)
+Element	Desktop	Mobile
+Logo Text (“Auríelle”)	64px	42px
+Tagline	18px	14px
+Navbar Menu	16px	14px
+Heading (H1)	48px	32px
+Body Text	18px	15px
+Buttons	16px	14px (uppercase)
